@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Blog Tech</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #2c3e50;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        main {
+            max-width: 900px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        article {
+            background: white;
+            padding: 1.5rem;
+            margin-bottom: 2rem;
+            border-radius: 6px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+        }
+
+        article h2 {
+            color: #2c3e50;
+            margin-bottom: 1rem;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 0.5rem;
+        }
+
+        article p {
+            color: #444;
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Meu Blog Tech</h1>
+        <p>Artigos e dicas sobre tecnologia</p>
+    </header>
+
+    <!-- Área principal do conteúdo -->
+    <main>
+        <!-- Primeiro post/artigo -->
+        <article>
+            <h2>Meu primeiro post</h2>
+            <p>Neste artigo vamos entender como criar a estrutura básica de uma página HTML e aplicar estilos com CSS. Organizar o código de forma clara ajuda muito no desenvolvimento e na manutenção do site.</p>
+            <p>Usamos a tag <code>&lt;main&gt;</code> para envolver todo o conteúdo principal, e <code>&lt;article&gt;</code> para separar cada post ou artigo, deixando a página mais organizada e semântica.</p>
+        </article>
+
+        <!-- Segundo post/artigo -->
+        <article>
+            <h2>Meu segundo post</h2>
+            <p>Agora que já temos a estrutura pronta, adicionamos um segundo artigo dentro da mesma área principal. Isso mostra como é fácil incluir novos conteúdos mantendo o mesmo padrão visual.</p>
+            <p>Com o uso de <code>max-width</code> e <code>margin: 0 auto</code>, garantimos que o conteúdo fique sempre bem centralizado e legível, independente do tamanho da tela do usuário.</p>
+        </article>
+    </main>
+</body>
+</html>
